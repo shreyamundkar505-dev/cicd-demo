@@ -1,0 +1,25 @@
+{
+  "name": "cicd-demo",
+  "version": "1.0.0",
+  "description": "Login page feature",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shreyamundkar505-dev/cicd-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shreyamundkar505-dev/cicd-demo/issues"
+  },
+  "homepage": "https://github.com/shreyamundkar505-dev/cicd-demo#readme"
+}
